@@ -3,7 +3,9 @@
 [![Release](https://img.shields.io/github/v/release/MattFor/neural-network)](https://github.com/MattFor/neural-network/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-A feedforward multithreaded neural network written from scratch in C++26, submitted as the final project for the algorithms and data structures class.
+A feedforward neural network written from scratch in C++23, submitted as the final project for the algorithms and data structures class.
+
+![A real run on car.data: loading and splitting the data, the generated 21-14-8-4 topology, then training to 100% and 96.5% test accuracy](docs/images/showcase.png)
 
 ## Requirements
 
@@ -24,7 +26,8 @@ Available data:
 ```
 
 - **car.data** - the UCI _Car Evaluation_ set, bundled in `datasets/car/`. 1,728 samples, six categorical attributes
-  one-hot encoded into 21 inputs, four output classes. Trains to ~100% test accuracy very quickly.
+  one-hot encoded into 21 inputs, four output classes. Trains in about 0.1 s to 100% training accuracy and about
+  96% test accuracy (334 of 346 in the run above).
 - **mnist** - handwritten digits. **The CSVs are not included**. Download
   `mnist_train.csv` and `mnist_test.csv` from
   [pjreddie.com/projects/mnist-in-csv](https://pjreddie.com/projects/mnist-in-csv/) and place them in `datasets/mnist/`.
